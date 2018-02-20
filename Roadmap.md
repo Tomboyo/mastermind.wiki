@@ -3,11 +3,10 @@
 The objectives of mastermind are:
 1. **Be digestible by a human being**. This is a complicated enough concept without being obtuse to read, so every whit of code should be as simple and immediately understandable as possible. The interactions between objects might be complex by their nature, but hopefully good naming conventions and design/review processes can ease this.
 2. **Be extensible where valuable**. For this program to be valuable, it needs to allow the user to customize its operation and extend its decision-making capabilities.
-3. **Be efficient**. Don't sacrifice functionality or readability for efficiency, but make sure the algorithm is capable of solving the more interesting permutations of the game in a reasonable amount of time. The original implementation of this used a well-documented heuristic to produce an answer that was useful, but not exact. Our objective is to compute nontrivial permutations exactly if possible, and use heuristics where necessary. This will be a configurable choice.
 
 ## Areas of Concern
 ### Parallelization
-In order to achieve #3 above, the algorithm will inevitably need to fan out across cores across processors. This problem space quickly gets too large to solve in a restricted area by any means.
+The algorithm will inevitably need to fan out across cores across processors, especially using the enumerative approach. This problem space quickly gets too large to solve in a restricted area by any means.
 1. [DONE] The algorithm should be multi-threaded
 2. The algorithm should be multi-processed
 
